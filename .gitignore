@@ -1,0 +1,14 @@
+# Build outputs: every script recreates these
+*.pkl
+future_weather_data.csv
+output/
+*.nc
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store

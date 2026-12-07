@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+xarray
+netCDF4
+cdsapi
+metpy
+requests
+beautifulsoup4
+openpyxl
+xlrd

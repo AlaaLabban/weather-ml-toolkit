@@ -12,6 +12,13 @@ The core of the project is a two-stage forecasting process:
 
 ---
 
+> **Layout:** the pipeline was run separately for three cities, so each of
+> `jeddah/`, `buraidah/` and `kolkata/` holds its own copy of the scripts and
+> that city's historical weather CSV. Run the steps below from inside a city
+> folder. The plots further down are from the Jeddah run.
+
+---
+
 ## 2. Project Workflow
 
 The entire process is broken down into three main steps, executed by three separate scripts.
